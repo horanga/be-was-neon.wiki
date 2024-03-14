@@ -14,6 +14,7 @@
 -getLogger(인자)에서 인자는 기록을 남기고자 하는 class의 이름인 거 같다. 왜 생성자를 안쓰고 getLogger를 쓰는지 궁금했는데, 특정 시스템에 대한 로그를 계속 남긴다고 생각하면 이해가 된다. 미리 만들어놓은 것을 계속 가져와서 쓰면 되는거고, 만약 생성돼있지 않으면 새로 만들어주는 기능까지 있다.
 
 
+
 ```java
 2) if (args != null && args.length > 0) {
      return Integer.parseInt(args[0]);`
@@ -132,3 +133,6 @@ The above constructor only creates a new socket when the server has accepted the
 debug, info, warn, error, fatal
 ALL < DEBUG < INFO < WARN < ERROR < FATAL < OFF
 
+
+log 관련해서 추가로 볼 자료
+https://www3.ntu.edu.sg/home/ehchua/programming/java/JavaLogging.html
