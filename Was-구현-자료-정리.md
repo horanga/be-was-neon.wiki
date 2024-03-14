@@ -122,3 +122,13 @@ The above constructor only creates a new socket when the server has accepted the
 
 -원래는 클라이언트의 소켓도 만들어주는 거 같다. 이번 미션에서는 클라이언트 소켓은 딱히 만들지 않은 듯하다.
 
+![11111](https://github.com/horanga/CS-Interview-study/assets/148988364/b441fdbc-cf32-4770-8631-30209280e730)
+
+이걸 보면, 서버가 연결을 accpet하면 새로운 소켓이 만들어진다고 한다(서버 소켓과 포트 번호 동일)
+이 소켓은 listensocket에 들어오는 연결 요청을 계속해서 듣는 역할을 하면서 동시에 이미 연결된 클라이언트 소켓에서 오는 입력을 받는 역할을 한다.
+
+
+*log의 레벨은 총 5개가 있다. (로그 추가로 더 공부할 것)
+debug, info, warn, error, fatal
+ALL < DEBUG < INFO < WARN < ERROR < FATAL < OFF
+
