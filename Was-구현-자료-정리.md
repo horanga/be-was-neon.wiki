@@ -136,3 +136,10 @@ ALL < DEBUG < INFO < WARN < ERROR < FATAL < OFF
 
 log 관련해서 추가로 볼 자료
 https://www3.ntu.edu.sg/home/ehchua/programming/java/JavaLogging.html
+
+
+**4)public static Collection<User> findAll() {
+        return users.values();
+    }
+
+-->맵은 values()로 Collections<타입>을 반환하는 것을 이번에 알게 됐다. 
