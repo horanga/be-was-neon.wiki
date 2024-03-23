@@ -100,21 +100,72 @@ URLs are "write-once" objects. Once you've created a URL object, you cannot chan
 (5)URL 클래스는 파싱을 위한 다양한 메서드들을 제공한다.
 
 -getProtocol
+
 Returns the protocol identifier component of the URL.
+
 -getAuthority
+
 Returns the authority component of the URL.
+
 -getHost
+
 Returns the host name component of the URL.
+
 -getPort
+
 Returns the port number component of the URL. The getPort method returns an integer that is the port number. If the port is not set, getPort returns -1.
+
 -getPath
+
 Returns the path component of this URL.
+
 -getQuery
+
 Returns the query component of this URL.
+
 -getFile
+
 Returns the filename component of the URL. The getFile method returns the same as getPath, plus the concatenation of the value of getQuery, if any.
+
 getRef
+
 Returns the reference component of the URL.
 
 
+```JAVA
+public class URLReader {
+    public static void main(String[] args) throws Exception {
+
+        URL oracle = new URL("http://www.oracle.com/");
+        BufferedReader in = new BufferedReader(
+        new InputStreamReader(oracle.openStream()));
+
+        String inputLine;
+        while ((inputLine = in.readLine()) != null)
+            System.out.println(inputLine);
+        in.close();
+    }
+}
+
+```
+
+URL을 읽을 때는 openStream이라는 메서드를 통해서 스트림을 만들고, 이를 통해 URL의 콘텐츠를 읽을 수 있다. 
+
+```JAVA
+try {
+    URL myURL = new URL("http://example.com/");
+    URLConnection myURLConnection = myURL.openConnection();
+    myURLConnection.connect();
+} 
+catch (MalformedURLException e) { 
+    // new URL() failed
+    // ...
+} 
+catch (IOException e) {   
+    // openConnection() failed
+    // ...
+}
+```
+
+URL 인스턴스를 만든뒤 연결을 할 떄는 openConnection();을 사용하면 된다. 
 
